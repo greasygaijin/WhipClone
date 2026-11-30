@@ -14,7 +14,7 @@ New here? Start with [docs/new-developers.md](docs/new-developers.md), then
 
 ## First test build
 
-`main` as of 2026-11-29 is Whiplash's first test build for AMD cards. It is
+This as of 2026-11-29 is Whiplash's first test build for AMD cards. It is
 for testers: expect problems, and please report them. There is no
 downloadable binary and no build tag yet; build `main` from source as
 described under [How to run it](#how-to-run-it).
