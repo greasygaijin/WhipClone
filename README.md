@@ -3,7 +3,7 @@ Clone of Community Translation Tool from the Whiplash Team.
 Check Branches for individual Repos (Inside the ZIPs), 
 Clone this one for the whole package raw.
 
-Windows only for now: Linux support isn't in this release. Tomorrow we'll release a document to help you patch in Linux support with Claude, if you can't manage it on your own.
+Windows only for now: Linux support isn't in this release. 
 
 
 BEFORE YOU START: WHAT YOU NEED
